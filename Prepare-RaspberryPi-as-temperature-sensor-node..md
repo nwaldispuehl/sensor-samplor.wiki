@@ -102,9 +102,29 @@ This prevents the wifi adapter from going to power-save mode which would let it 
 
 We are installing the SensorSamplor directly from source. We need this to install the temperature sensor driver.
 
+### Clone git repository
+
     $ cd
     $ git clone https://github.com/nwaldispuehl/sensor-samplor.git
+    $ cd sensor-samplor
 
-...
+### Install temperature sensor driver
+
+First, install some building tools:
+
+    $ sudo apt-get install ...
+
+Then you can compile and install the driver with this command:
+
+    $ ./gradlew installDht22Driver
+
+The file 'libPiDht.so' will be created and copied into the '/var/lib' directory.
+
+### Build SensorSamplor
+
+Build the actual software like this:
+
+    $ ./gradlew installApp
+
 
 ## Run the SensorSamplor
