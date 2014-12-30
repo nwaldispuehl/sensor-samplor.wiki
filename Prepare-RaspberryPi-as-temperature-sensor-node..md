@@ -42,7 +42,7 @@ This should give a list of all devices in this subnet, e.g.:
     Host is up (0.000094s latency).
     Nmap scan report for 192.168.1.40
 
-Pick the most one which looks most like the new device and try to connect to it via secure shell:
+Pick the one which looks most like the new device and try to connect to it via secure shell:
 
     $ ssh pi@192.168.1.40
 
