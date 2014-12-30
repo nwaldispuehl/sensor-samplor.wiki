@@ -98,6 +98,12 @@ and add the following line:
 
 This prevents the wifi adapter from going to power-save mode which would let it get unresponsive.
 
+You could then restart the networking service with this command:
+
+    $ sudo service networking restart
+
+This certainly disconnects you from the node. You could also just reboot the Pi.
+
 ## Install the SensorSamplor
 
 We are installing the SensorSamplor directly from source. We need this to install the temperature sensor driver.
@@ -110,11 +116,7 @@ We are installing the SensorSamplor directly from source. We need this to instal
 
 ### Install temperature sensor driver
 
-First, install some building tools:
-
-    $ sudo apt-get install ...
-
-Then you can compile and install the driver with this command:
+You can compile and install the driver with this command:
 
     $ ./gradlew installDht22Driver
 
@@ -125,6 +127,3 @@ The file 'libPiDht.so' will be created and copied into the '/var/lib' directory.
 Build the actual software like this:
 
     $ ./gradlew installApp
-
-
-## Run the SensorSamplor
