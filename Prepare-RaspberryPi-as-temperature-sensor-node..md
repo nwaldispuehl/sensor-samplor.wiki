@@ -1,4 +1,4 @@
-[Raspberry Pi image]
+![Raspberry Pi with AM2302 sensor](img/raspberry_pi_with_am2302_sensor.jpg)
 
 To have a RaspberryPi with the DHT22 / AM2302 temperature sensor prepared as sensor node for the SensorSamplor, you can follow these steps:
 
