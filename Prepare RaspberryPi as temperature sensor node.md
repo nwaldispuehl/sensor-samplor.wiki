@@ -104,9 +104,9 @@ You could then restart the networking service with this command:
 
 This certainly disconnects you from the node. You could also just reboot the Pi.
 
-## Install the SensorSamplor
+## Install the SensorSamplor temperature sensor driver
 
-We are installing the SensorSamplor directly from source. We need this to install the temperature sensor driver.
+We need the SensorSamplor source to install the temperature sensor driver.
 
 ### Clone git repository
 
