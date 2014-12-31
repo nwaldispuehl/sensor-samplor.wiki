@@ -121,13 +121,3 @@ You can compile and install the driver with this command:
     $ ./gradlew installDht22Driver
 
 The file 'libPiDht.so' will be created and copied into the '/var/lib' directory.
-
-### Build SensorSamplor
-
-Build the actual software like this:
-
-    $ ./gradlew installApp
-
-The software is now available in the directory:
-
-    ./sensorsamplor.app/build/install/sensorsamplor.app/
