@@ -120,4 +120,4 @@ You can compile and install the driver with this command:
 
     $ ./gradlew installDht22Driver
 
-The file 'libPiDht.so' will be created and copied into the '/var/lib' directory.
+The file ```libPiDht.so``` will be created and copied into the ```/var/lib``` directory.
