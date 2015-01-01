@@ -1,5 +1,11 @@
 To download and install the SensorSamplor on you RaspberryPi, follow these steps:
 
+## Login in to Raspberry Pi
+
+Connect yourself to your Pi via secure shell:
+
+    $ ssh pi@myRaspberryPi
+
 ## Download source code
 
 Clone the git repository into your home directory:
