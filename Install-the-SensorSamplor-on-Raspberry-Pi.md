@@ -18,7 +18,7 @@ Clone the git repository into your home directory:
 
 Then, after having changed into the project directory, build an installable version of the software:
 
-    $ ./gradlew installApp
+    $ ./gradlew installDist
 
 After some minutes, the usable software is to be found in the directory:
 
