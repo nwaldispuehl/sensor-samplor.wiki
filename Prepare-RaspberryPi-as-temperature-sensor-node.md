@@ -24,6 +24,14 @@ http://www.raspberrypi.org/documentation/installation/installing-images/README.m
 
 Then, plug in the memory card, the wifi adapter, the sensor and the power cable. Since your wifi is protected with password, you need to plug the Raspberry Pi into your network with a LAN cable (ethernet) for this time. After having done so, you can turn the power on and it should boot up.
 
+#### Plug in AM2302 sensor
+
+The AM2302 (http://www.adafruit.com/products/393) sensor is already equipped with cables and stuff. There are three cables going out of it, power, ground, and data. These should be marked on the case of the sensor and thus be identifiable. The Raspberry Pi has an array of communication pins (GPIO):
+https://www.raspberrypi.org/documentation/usage/gpio/
+
+Connect the power cable to the 3V power pin, the ground cable to the ground pin (no, really?! :D) and the data cable to some GPIO data pin, e.g. the #4.
+
+
 ### Connect to it
 
 After some minutes, the Raspberry Pi should have booted up. Given your network supports DHCP, the Pi should have received an IP address for the LAN cable interface and is now visible in your network. You can obtain its IP address by scanning your local network like this (assuming you use the 192.168.1.x network): 
