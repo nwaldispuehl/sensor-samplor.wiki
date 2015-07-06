@@ -86,18 +86,6 @@ Add your network:
         psk="myWifiPassword"
     }
 
-#### Deactivate power-safe mode
-
-Edit the interfaces file:
-
-    $ sudo vim /etc/network/interfaces
-
-and add the following line:
-
-    wireless-power off
-
-This prevents the wifi adapter from going to power-save mode which would let it get unresponsive.
-
 You could then restart the networking service with this command:
 
     $ sudo service networking restart
